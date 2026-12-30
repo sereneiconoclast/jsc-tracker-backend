@@ -24,7 +24,7 @@ def lambda_handler(event:, context:)
 
     # Check if user is already an admin
     if user.admin?
-      return {
+      next {
         message: "User #{user_sub} is already an admin",
         user_sub: user_sub,
         already_admin: true

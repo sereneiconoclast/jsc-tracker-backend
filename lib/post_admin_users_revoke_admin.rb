@@ -24,7 +24,7 @@ def lambda_handler(event:, context:)
 
     # Check if user is not an admin
     unless user.admin?
-      return {
+      next {
         message: "User #{user_sub} is not an admin",
         user_sub: user_sub,
         already_not_admin: true
