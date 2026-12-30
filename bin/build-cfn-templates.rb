@@ -43,7 +43,7 @@ class CloudFormationTemplateBuilder
       Code:
         S3Bucket: 'static.us-west-2.infinitequack.net'
         S3Key: 'lambda/jsc-tracker-lambda.zip'
-      Runtime: ruby3.3
+      Runtime: ruby3.4
       Timeout: 30
       MemorySize: 128
 YAML
